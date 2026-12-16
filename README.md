@@ -38,7 +38,10 @@ The dataset contains 500 observations and 8 variables.
 | Time on App | Average time spent on the mobile app in minutes |
 | Time on Website | Average time spent on the website in minutes |
 | Length of Membership | Customer membership duration in years |
-| Yearly Amount Spent | Annual customer spending in dollars (target) 
+| Yearly Amount Spent | Annual customer spending in dollars (target) |
+| Email | | Email address of the customers |
+| Address | Street address of the customer |
+| Avatar | The colors associated with customers' profiles 
 
 ## Exploratory Data Analysis
 
