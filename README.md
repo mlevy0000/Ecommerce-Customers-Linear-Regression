@@ -34,14 +34,14 @@ The dataset contains 500 observations and 8 variables.
 
 | Feature | Description |
 |---|---|
-| Avg. Session Length | Average duration of in-store consultation sessions 
+| Avg. Session Length | Average duration of in-store consultation sessions |
 | Time on App | Average time spent on the mobile app in minutes |
 | Time on Website | Average time spent on the website in minutes |
 | Length of Membership | Customer membership duration in years |
 | Yearly Amount Spent | Annual customer spending in dollars (target) |
-| Email | | Email address of the customers |
-| Address | Street address of the customer |
-| Avatar | The colors associated with customers' profiles 
+| Email | Customer email address |
+| Address | Customer street address |
+| Avatar | Color associated with the customer's profile |
 
 ## Exploratory Data Analysis
 
